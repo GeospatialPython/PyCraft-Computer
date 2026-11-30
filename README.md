@@ -10,6 +10,49 @@ Unlike external Minecraft programming interfaces that require a separate Python 
 
 The larger goal of this project is to create a fully immersive, programmable computer constructed primarily from native Minecraft components.
 
+## Screenshots
+<p align="left">
+  <img src="images/LodestonePythonComputer.png" alt="Lodestone and blackstone button Python Computer" width="600">
+  <br>
+  <em>The PyCraft Computer in Minecraft Bedrock Edition using a lodestone and polished blackstone button.</em>
+</p>
+
+<p align="left">
+  <img src="images/PythonDialog.png" alt="PyCraft dailog popup" width="600">
+  <br>
+  <em>The PyCraft Computer dialog when you press the blackstone button.</em>
+</p>
+
+<p align="left">
+  <img src="images/PythonOutputConsole.png" alt="PyCraft output dialog" width="600">
+  <br>
+  <em>The PyCraft Computer dialog output when you run a command.</em>
+</p>
+
+<p align="left">
+  <img src="images/ChatCommandConsole.png" alt="PyCraft output dialog" width="600">
+  <br>
+  <em>The PyCraft Computer chat command interface.</em>
+</p>
+
+<p align="left">
+  <img src="images/ChatCommandOutput.png" alt="PyCraft output dialog" width="600">
+  <br>
+  <em>PyCraft output from running a command in the chat console.</em>
+</p>
+
+<p align="left">
+  <img src="images/MultiLineChatCommands.png" alt="PyCraft output dialog" width="600">
+  <br>
+  <em>PyCraft multiline program input in the chat console.</em>
+</p>
+
+<p align="left">
+  <img src="images/MultilineChatCommandOutput.png" alt="PyCraft output dialog" width="600">
+  <br>
+  <em>PyCraft multiline program output from the chat console. You can input multiline programs in the GUI dialog using "\n" to denote line breaks</em>
+</p>
+
 ## Current Version
 
 Version 1.1.0

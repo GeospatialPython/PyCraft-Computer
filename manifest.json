@@ -1,0 +1,36 @@
+
+{
+    "format_version": 2,
+    "capabilities": ["script_eval"],
+    "header": {
+        "name": "Python Computer",
+        "description": "Python interpreter for Minecraft",
+        "uuid": "d547c352-19db-4fb5-a426-cd831ac78415",
+        "version": [1, 0, 0],
+        "min_engine_version": [1, 21, 80]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "f55b340e-48b9-4cb2-825d-173c41d92735",
+            "version": [1, 0, 0]
+        },
+        {
+            "type": "script",
+            "language": "javascript",
+            "uuid": "e07c5cf1-624e-46cb-a842-9b3417565168",
+            "version": [1, 0, 0],
+            "entry": "scripts/main.js"
+        }
+    ],
+"dependencies": [
+    {
+        "module_name": "@minecraft/server",
+        "version": "2.0.0"
+    },
+    {
+        "module_name": "@minecraft/server-ui",
+        "version": "2.0.0"
+    }
+]
+}
